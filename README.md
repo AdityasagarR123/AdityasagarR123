@@ -1,290 +1,128 @@
-<h1 align="center">Hey, I'm Aditya.</h1>
+<div align="center">
 
-<h3 align="center">
-ML Engineer & Researcher · Full-Stack Developer · Open-Source Contributor
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Aditya%20Sagar&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=ML%20Engineer%20%C2%B7%20AI%20Safety%20%C2%B7%20Open-Source%20Contributor&descAlignY=58&descSize=18" alt="Aditya Sagar banner" />
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/befa1ca3-cff0-458f-8dc7-3ff7ce398498" width="750" alt="Aditya's GitHub Banner"/>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=3FA7D6&center=true&vCenter=true&width=620&lines=I+don't+just+want+to+use+intelligent+systems.;I+want+to+understand+them.;AI+Safety+%C2%B7+Applied+ML+%C2%B7+Open+Source" alt="Typing intro" /></a>
+
+<p>
+  <a href="https://aditya-sagar-portfolio-29.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/aditya-sagar-1b35b2323/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:adityaisready2@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://instagram.com/d4crush"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
+
+</div>
 
 ---
 
 ## About Me
 
-I'm a Computer Science student and Full-Stack Developer with a growing focus on **Machine Learning, RAG, LLMs, AI security, and research**.
+I'm a Computer Science undergraduate working across **AI safety research, applied machine learning and full-stack development**. I build ML systems end to end, from datasets and models to APIs and dashboards, and I contribute to open-source infrastructure.
 
-I like understanding systems from the inside — how they retrieve information, where they fail, how they can be attacked, and how we can make them more reliable.
+I like opening systems up to see how they actually work: how they retrieve information, where they fail, how they can be attacked, and how to make them more reliable. These days that means adversarial ML, LLM evaluation and RAG, plus open-source work in codebases I didn't write.
 
-My foundation is in full-stack engineering. I build applications end-to-end, but increasingly my work sits closer to the intersection of **machine learning, security, and systems engineering**.
+- **Currently:** Growth Engineer Intern at **Stashbase.ai**
+- **Exploring:** RAG · Embeddings · AI Security · Adversarial ML · LLM Evaluation · Reproducible ML
+- **Off-screen:** trekking the Himalayas and working toward higher, harder routes
 
-I'm also actively contributing to open source, where I'm learning to work with unfamiliar codebases, investigate real problems, write production-oriented code, and collaborate with maintainers.
+<!-- INTRO VIDEO: on github.com, edit this README and drag your .mp4 onto the line below.
+     GitHub uploads it and pastes a https://github.com/user-attachments/assets/... link,
+     which plays as a video. Then delete this comment. -->
 
-I don't want to just use intelligent systems.
+---
 
-**I want to understand them.**
+## Education
+
+**Maharaja Surajmal Institute of Technology**, New Delhi
+B.Tech in Computer Science & Engineering · CGPA 7.66 / 10 · Graduating 2028
+
+---
+
+## Projects
+
+### AI Bouncer
+`FastAPI` `XGBoost` `DeBERTa-v3` `FAISS` `Next.js`
+
+A model-agnostic firewall that screens every prompt before it reaches the LLM.
+- 3-stage pipeline: Base64/regex checks, FAISS semantic matching against a live zero-day attack DB, and an XGBoost adversarial scorer
+- **0.971 F1, 95% recall, 0.67% false-positive rate** on a held-out multilingual test set; 5-fold CV F1 **0.990 ± 0.005**
+- SHAP/LIME explainability, GPT-2 perplexity anomaly checks, a grey-zone human review queue and a Red Team leaderboard
+
+### PrepMap
+`Next.js` `TypeScript` `FastAPI` `scikit-learn` `Hugging Face`
+
+Interview preparation built on an original, published dataset.
+- **1,770 interview questions** across 15 subjects with difficulty labels, plus hiring-process profiles for **19 companies** (14,780 company-question links)
+- TF-IDF subject and difficulty classifiers: Logistic Regression reached **0.762 macro F1** over 15 classes, beating Random Forest (0.628) and XGBoost (0.603)
+- FastAPI backend with 7 typed endpoints: seeded shareable practice sets, a question analyser and progress tracking
+
+### [Brave Custom Tab: Dynamic Video Extension](https://github.com/AdityasagarR123/Brave-Extension)
+`JavaScript` `GSAP` `Chrome Extension API`
+
+A glassmorphism new-tab page with user-uploadable video wallpapers, GSAP-animated search with particle and ripple effects, hover parallax, and full `chrome.storage` persistence with no backend.
+
+**More:** [InternScout](https://interscout-webscrapper-fqcu.vercel.app/) (web-intelligence platform) · TrustProof / TrustLens (AI review verification) · Farmer Support System
+
+---
+
+## Experience
+
+**Growth Engineer Intern** · Stashbase.ai
+*Current*
+
+**Research Intern, Machine Learning** · DRDO, Ministry of Defence, Govt. of India · New Delhi
+*June 2026 – August 2026*
+- Designed and built **Sentra**, a full-stack AI cyber-threat detection framework combining a NIDS (NSL-KDD: DoS, Probing, R2L, U2R) and a static malware classifier
+- Built reproducible preprocessing and trained a DNN (MLP 64-32, Adam, early stopping) benchmarked against a Random Forest baseline
+- Deployed both models with FastAPI (`/predict/network`, `/predict/malware`) behind a React + TypeScript dashboard
+
+**AI/ML Intern** · DomAiynLabs LLP · Remote
+*April 2026 – July 2026*
+- Contributed to **Bayora**, an automated adversarial red-teaming platform, through AI safety research, adversarial testing and documentation
+- Co-developed a hybrid adversarial prompt detector (regex, FAISS, XGBoost, fine-tuned DeBERTa-v3-base) whose deterministic fast path blocks in about **1.5 ms**
+- Led dataset collection, curating the adversarial and benign datasets behind blue-teaming and safety evaluations
+
+---
+
+## Open Source Contributions
+
+| Project | Contribution | Status |
+|---|---|---|
+| **riscv / [riscv-isa-explorer](https://github.com/riscv/riscv-isa-explorer)** | [#468](https://github.com/riscv/riscv-isa-explorer/pull/468) · [#486](https://github.com/riscv/riscv-isa-explorer/pull/486) · [#531](https://github.com/riscv/riscv-isa-explorer/pull/531) · [#532](https://github.com/riscv/riscv-isa-explorer/pull/532): fixed 17 duplicate extension entries in the landscape YAML and UDB exports (RVA23) and the canonical ordering in the riscv-config `isa_string` export; backfilled ratification state and version for 8 extensions; replaced generic manual URLs with spec-level sources for 6 privileged extensions; added regression tests | 4 merged |
+| **AOSSIE-Org / [OpenVerifiableLLM](https://github.com/AOSSIE-Org/OpenVerifiableLLM)** | [#207](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pull/207) · [#218](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pull/218): made the model verifier and verify CLI fail closed when no integrity hashes or checks exist, instead of reporting a false GREEN/PASS; added a five-case regression suite | 2 merged |
+| **ruxailab / [eye-tracker-api](https://github.com/ruxailab/eye-tracker-api)** | [#105](https://github.com/ruxailab/eye-tracker-api/pull/105): a 10-model regression benchmark for gaze calibration with leave-one-point-out evaluation and a sanity-check suite; pipeline verified at 0 px error on noiseless data | In review |
+| **Project-HAMi** (Kubernetes GPU infra, Go) | Issues #3120 and #3122: reported world-writable `0777` cache directories and ignored filesystem errors in the NVIDIA device plugin's `Allocate()` path, and proposed restricted permissions with explicit error handling | Security report |
 
 ---
 
 ## Tech Stack
 
-### Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,tailwind,nodejs,express,fastapi,mongodb,mysql,firebase,git,github,linux,docker" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,react,nextjs,nodejs,express,fastapi,tailwind,mongodb,firebase,tensorflow,sklearn,gcp,git,postman&perline=9" alt="Tech stack" />
 </p>
 
-### Machine Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
-</p>
-
-`Scikit-learn` · `XGBoost` · `Pandas` · `NumPy` · `Transformers`
-
-### Areas I'm Exploring
-
-`RAG` · `LLMs` · `Information Retrieval` · `Embeddings` · `AI Security` · `Adversarial ML` · `LLM Evaluation` · `AI Agents` · `Reproducible ML`
+<p align="center"><b>ML & Data:</b> Pandas · NumPy · scikit-learn · TensorFlow · Keras · XGBoost · Hugging Face · FAISS · Matplotlib</p>
+<p align="center"><b>Core CS:</b> Data Structures & Algorithms · OOP · DBMS · Operating Systems</p>
 
 ---
 
-# Projects
-
-### Sentara
-
-An AI-based cyber-threat detection framework built around two ML pipelines:
-
-- Network activity classification using NSL-KDD
-- Malicious vs. benign executable classification using PE features
-- DNN and Random Forest baselines
-- FastAPI inference backend
-- React frontend
-
-**Stack:** Python · Machine Learning · FastAPI · React
-
-[Live Demo](https://cyber-threat-detection-backend.vercel.app/) · [GitHub](https://github.com/AdityasagarR123/Sentra)
-
----
-
-### AI-BOUNCER
-
-A machine-learning pipeline for detecting adversarial prompts and jailbreak attempts against LLM applications.
-
-The system uses a two-stage architecture:
-
-**XGBoost** handles fast initial classification, while **DeBERTa-v3** evaluates uncertain or higher-risk prompts.
-
-The project focuses on building practical defenses against adversarial inputs while keeping inference cost and latency in mind.
-
-**Stack:** Python · XGBoost · DeBERTa · Transformers · PyTorch
-
----
-
-### TrustProof / TrustLens
-
-An AI-assisted review verification platform designed to distinguish trustworthy reviews from potentially manipulated or fabricated ones.
-
-The system combines:
-
-- Purchase and bill verification
-- OTP validation
-- Text authenticity analysis
-- Media validation
-- Experience consistency checks
-- Trust scoring
-
-**Stack:** React · TypeScript · Firebase · Gemini · AI Agents
-
----
-
-### InternScout
-
-A web intelligence platform built around automated data collection and analysis.
-
-The project combines web scraping, API-based processing and a deployed frontend/backend system to discover and analyze online opportunities and signals.
-
-**Stack:** React · Python · Web Scraping · APIs · Vercel · Render
-
-[Live](https://interscout-webscrapper-fqcu.vercel.app/) · [API](https://interscout-webscrappervirality-intel-api.onrender.com/)
-
----
-
-### Farmer Support System
-
-A full-stack platform designed to provide farmers with accessible information and technology-driven assistance.
-
-**Stack:** React · Node.js · MongoDB · AI/ML
-
----
-
-# Open Source
-
-Open source has become one of the most important parts of how I learn.
-
-Personal projects let you control the environment.
-
-Open source doesn't.
-
-You have to understand code written by someone else, work within an existing architecture, respect project conventions, justify your changes, test them properly, and accept that maintainers may tell you that your solution isn't needed.
-
-That process is what interests me.
-
-## OpenVerifiableLLM — AOSSIE
-
-**Focus:** AI verification · reproducibility · evidence · model releases
-
-I was given a dedicated frontend contributor brief and built the public frontend around the project's evidence and verification architecture.
-
-### What I worked on
-
-- Evidence Explorer with filtering across phase, scope, kind and result
-- Evidence detail and parent/child lineage
-- SHA-256 digest handling
-- Historical and superseded evidence
-- Base and conversational model release interfaces
-- Verification profiles and result semantics
-- Isolated mock inference adapter
-- Runtime schema validation with Zod
-- Responsive frontend architecture
-- Accessibility testing
-- Unit and browser testing
-- Production build and isolation checks
-
-The current PR contains:
-
-**14 commits · 56 files · 6,066 additions**
-
-Validation:
-
-```text
-TypeScript typecheck       Passed
-48 Vitest tests            Passed
-27 Playwright tests        Passed
-Production build           Passed
-Production isolation       Passed
-Accessibility audit        0 violations
-Clean dependency install   0 vulnerabilities
-```
-
-### Contribution
-
-**[PR #178 — feat(frontend): add static evidence explorer and model release interface](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pull/178)**
-
-The interesting part of this contribution wasn't simply building the interface.
-
-The project required the frontend to distinguish between **what has actually been verified, what has merely been reported, and what is still unavailable**.
-
-That meant designing the UI around evidence rather than assumptions.
-
----
-
-## Project-HAMi
-
-**Focus:** Kubernetes · NVIDIA GPU infrastructure · Security · Go
-
-My work on HAMi began with a security-oriented investigation of the NVIDIA device-plugin implementation.
-
-I identified an issue in the `Allocate()` path involving:
-
-```go
-os.RemoveAll(...)
-os.MkdirAll(..., 0777)
-os.Chmod(..., 0777)
-```
-
-The filesystem errors were being ignored, while the host-side cache directory was being created with world-writable permissions.
-
-I documented the potential reliability and security implications, traced the issue against an existing security pattern in the repository, proposed explicit error handling and restricted permissions, and drafted the corresponding implementation.
-
-### Contributions
-
-**[Issue #3120 — insecure 0777 permissions and unhandled directory creation errors](https://github.com/Project-HAMi/HAMi/issues/3120)**
-
-**[Issue #3122 — restrict permissions and handle errors for cache directory](https://github.com/Project-HAMi/HAMi/issues/3122)**
-
-I also investigated a conflicting Helm documentation entry:
-
-**[Issue #3111 — duplicate/conflicting `devicePlugin.nvidiaDriverRoot`](https://github.com/Project-HAMi/HAMi/issues/3111)**
-
-The documentation was ultimately maintained in another repository, which was another useful lesson: **contribution is also knowing when not to change something.**
-
----
-
-## What Open Source Is Teaching Me
-
-Open source has changed how I approach engineering.
-
-I'm learning to:
-
-- Read unfamiliar systems before changing them
-- Investigate instead of assuming
-- Write issues that others can reproduce
-- Make changes that respect existing architecture
-- Treat security as part of engineering, not an afterthought
-- Test what I build
-- Separate evidence from claims
-- Accept review and criticism
-- Understand the reasoning behind maintainers' decisions
-
-I'm still early in this journey.
-
-But I'm no longer learning only by building things from scratch.
-
-I'm learning by **entering systems that already exist and trying to make them better.**
-
----
-
-# GitHub
+## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adityasagarr123&show_icons=true&theme=tokyonight" width="48%" alt="Aditya's GitHub Stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adityasagarr123&theme=tokyonight" width="48%" alt="Aditya's GitHub Streak"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AdityasagarR123&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=AdityasagarR123&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityasagarr123&theme=tokyo-night" alt="GitHub Activity Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AdityasagarR123&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
 </p>
 
 ---
 
-# Beyond Code
-
-I spend a lot of my time in front of a screen.
-
-So when I get away from it, I usually go as far away as possible.
-
-I'm drawn to **mountains and high-altitude climbing**.
-
-I've spent time trekking through the Himalayas, and I want to keep pushing toward higher and harder routes.
-
-There's something about being above the clouds, carrying everything you need on your back, and having no shortcut to the summit that I find difficult to replace.
+<div align="center">
 
 **Build quietly. Go farther.**
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" alt="footer" />
 
-## Connect
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/aditya-sagar-1b35b2323/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" width="45"/>
-</a>
-
-&nbsp;&nbsp;&nbsp;
-
-<a href="https://instagram.com/d4crush" target="_blank">
-  <img src="https://skillicons.dev/icons?i=instagram" width="45"/>
-</a>
-
-&nbsp;&nbsp;&nbsp;
-
-<a href="mailto:adisagar450@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" width="45"/>
-</a>
-
-</p>
-
-<p align="center">
-  <i>“The journey matters more than the destination.”</i>
-</p>
+</div>
